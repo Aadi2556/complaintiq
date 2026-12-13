@@ -1,0 +1,251 @@
+complaint_id,complaint_text
+syn-001,My replacement debit card has not arrived after two weeks. I have already checked the information available to me.
+syn-002,My loan repayment was taken before the agreed date. I would appreciate a clear explanation of the next steps.
+syn-003,I noticed a card payment that I did not make. Please secure the account and tell me what action to take.
+syn-004,"The mobile banking app closes whenever I try to view transactions. I have restarted the app, but the problem is still happening."
+syn-005,I waited a long time at the branch but could not speak to an adviser. I would appreciate help arranging a better time to visit.
+syn-006,My scheduled bill payment has not reached the company I paid. Please check the account and explain what happened.
+syn-007,I would like to know when telephone support is available. I would appreciate a simple explanation.
+syn-008,My replacement debit card has not arrived after two weeks. Please review this and explain what I should do next.
+syn-009,My loan repayment was taken before the agreed date. Please review the details and let me know what options I have.
+syn-010,I noticed a card payment that I did not make. I would like this checked as soon as possible.
+syn-011,The mobile banking app closes whenever I try to view transactions. Please check whether there is an issue with the digital service.
+syn-012,I waited a long time at the branch but could not speak to an adviser. Please review what happened during my visit.
+syn-013,My scheduled bill payment has not reached the company I paid. I would appreciate an update on the status of this payment.
+syn-014,I would like to know when telephone support is available. Please point me to the right information.
+syn-015,My replacement debit card has not arrived after two weeks. I would appreciate a clear update from the card team.
+syn-016,My loan repayment was taken before the agreed date. I have tried to find the answer in my account information.
+syn-017,I noticed a card payment that I did not make. I am concerned about the safety of my account.
+syn-018,The mobile banking app closes whenever I try to view transactions. I would appreciate help getting this feature to work.
+syn-019,I waited a long time at the branch but could not speak to an adviser. I was hoping to get a clear answer while I was there.
+syn-020,My scheduled bill payment has not reached the company I paid. Could someone review the transaction details?
+syn-021,I would like to know when telephone support is available. Could someone let me know where to find the details?
+syn-022,My replacement debit card has not arrived after two weeks. This has made it difficult to complete my usual banking.
+syn-023,My loan repayment was taken before the agreed date. Could someone check this and provide an update?
+syn-024,I noticed a card payment that I did not make. Please let me know whether any further steps are needed.
+syn-025,The mobile banking app closes whenever I try to view transactions. I have tried again later and received the same result.
+syn-026,I waited a long time at the branch but could not speak to an adviser. Could someone explain how this service is meant to work?
+syn-027,My scheduled bill payment has not reached the company I paid. I have checked my records but still need an explanation.
+syn-028,I would like to know when telephone support is available. I have looked online but could not find a clear answer.
+syn-029,"My replacement debit card has not arrived after two weeks. I tried again later, but the issue has not changed."
+syn-030,My loan repayment was taken before the agreed date. I need help understanding how this affects my repayments.
+syn-031,I noticed a card payment that I did not make. I have not been able to confirm whether the activity is genuine.
+syn-032,The mobile banking app closes whenever I try to view transactions. Could someone explain how I can complete this online?
+syn-033,I waited a long time at the branch but could not speak to an adviser. I would like an update before making another trip.
+syn-034,My scheduled bill payment has not reached the company I paid. Please let me know when this should be resolved.
+syn-035,I would like to know when telephone support is available. Please let me know what I should do next.
+syn-036,My replacement debit card has not arrived after two weeks. Could someone look into this and get back to me?
+syn-037,My loan repayment was taken before the agreed date. Please let me know how this can be resolved.
+syn-038,I noticed a card payment that I did not make. Could someone review this urgently and contact me?
+syn-039,The mobile banking app closes whenever I try to view transactions. Please let me know if there is another way to do this.
+syn-040,I waited a long time at the branch but could not speak to an adviser. Please let me know how the branch can assist me.
+syn-041,My scheduled bill payment has not reached the company I paid. I would like to understand what action I need to take.
+syn-042,I would like to know when telephone support is available. Thank you for helping me understand this.
+syn-043,My debit card was declined at a shop even though I believe I have enough funds. I have already checked the information available to me.
+syn-044,I do not understand the interest shown on my loan statement. I would appreciate a clear explanation of the next steps.
+syn-045,There is a transfer on my account that I do not recognise. Please secure the account and tell me what action to take.
+syn-046,"I cannot sign in to online banking after resetting my password. I have restarted the app, but the problem is still happening."
+syn-047,The branch appointment I booked was cancelled without notice. I would appreciate help arranging a better time to visit.
+syn-048,A transfer I made is still pending in my account. Please check the account and explain what happened.
+syn-049,Please explain what documents are needed to open an account. I would appreciate a simple explanation.
+syn-050,My debit card was declined at a shop even though I believe I have enough funds. Please review this and explain what I should do next.
+syn-051,I do not understand the interest shown on my loan statement. Please review the details and let me know what options I have.
+syn-052,There is a transfer on my account that I do not recognise. I would like this checked as soon as possible.
+syn-053,I cannot sign in to online banking after resetting my password. Please check whether there is an issue with the digital service.
+syn-054,The branch appointment I booked was cancelled without notice. Please review what happened during my visit.
+syn-055,A transfer I made is still pending in my account. I would appreciate an update on the status of this payment.
+syn-056,Please explain what documents are needed to open an account. Please point me to the right information.
+syn-057,My debit card was declined at a shop even though I believe I have enough funds. I would appreciate a clear update from the card team.
+syn-058,I do not understand the interest shown on my loan statement. I have tried to find the answer in my account information.
+syn-059,There is a transfer on my account that I do not recognise. I am concerned about the safety of my account.
+syn-060,I cannot sign in to online banking after resetting my password. I would appreciate help getting this feature to work.
+syn-061,The branch appointment I booked was cancelled without notice. I was hoping to get a clear answer while I was there.
+syn-062,A transfer I made is still pending in my account. Could someone review the transaction details?
+syn-063,Please explain what documents are needed to open an account. Could someone let me know where to find the details?
+syn-064,My debit card was declined at a shop even though I believe I have enough funds. This has made it difficult to complete my usual banking.
+syn-065,I do not understand the interest shown on my loan statement. Could someone check this and provide an update?
+syn-066,There is a transfer on my account that I do not recognise. Please let me know whether any further steps are needed.
+syn-067,I cannot sign in to online banking after resetting my password. I have tried again later and received the same result.
+syn-068,The branch appointment I booked was cancelled without notice. Could someone explain how this service is meant to work?
+syn-069,A transfer I made is still pending in my account. I have checked my records but still need an explanation.
+syn-070,Please explain what documents are needed to open an account. I have looked online but could not find a clear answer.
+syn-071,"My debit card was declined at a shop even though I believe I have enough funds. I tried again later, but the issue has not changed."
+syn-072,I do not understand the interest shown on my loan statement. I need help understanding how this affects my repayments.
+syn-073,There is a transfer on my account that I do not recognise. I have not been able to confirm whether the activity is genuine.
+syn-074,I cannot sign in to online banking after resetting my password. Could someone explain how I can complete this online?
+syn-075,The branch appointment I booked was cancelled without notice. I would like an update before making another trip.
+syn-076,A transfer I made is still pending in my account. Please let me know when this should be resolved.
+syn-077,Please explain what documents are needed to open an account. Please let me know what I should do next.
+syn-078,My debit card was declined at a shop even though I believe I have enough funds. Could someone look into this and get back to me?
+syn-079,I do not understand the interest shown on my loan statement. Please let me know how this can be resolved.
+syn-080,There is a transfer on my account that I do not recognise. Could someone review this urgently and contact me?
+syn-081,I cannot sign in to online banking after resetting my password. Please let me know if there is another way to do this.
+syn-082,The branch appointment I booked was cancelled without notice. Please let me know how the branch can assist me.
+syn-083,A transfer I made is still pending in my account. I would like to understand what action I need to take.
+syn-084,Please explain what documents are needed to open an account. Thank you for helping me understand this.
+syn-085,I was charged twice for one card purchase. I have already checked the information available to me.
+syn-086,I have not received an update about my loan application. I would appreciate a clear explanation of the next steps.
+syn-087,Someone called pretending to be from the bank and asked for my details. Please secure the account and tell me what action to take.
+syn-088,"The balance displayed in the banking app does not refresh. I have restarted the app, but the problem is still happening."
+syn-089,I was given different answers by two staff members at the branch. I would appreciate help arranging a better time to visit.
+syn-090,I do not understand a fee shown on my monthly account statement. Please check the account and explain what happened.
+syn-091,I would like to know how to update my communication preferences. I would appreciate a simple explanation.
+syn-092,I was charged twice for one card purchase. Please review this and explain what I should do next.
+syn-093,I have not received an update about my loan application. Please review the details and let me know what options I have.
+syn-094,Someone called pretending to be from the bank and asked for my details. I would like this checked as soon as possible.
+syn-095,The balance displayed in the banking app does not refresh. Please check whether there is an issue with the digital service.
+syn-096,I was given different answers by two staff members at the branch. Please review what happened during my visit.
+syn-097,I do not understand a fee shown on my monthly account statement. I would appreciate an update on the status of this payment.
+syn-098,I would like to know how to update my communication preferences. Please point me to the right information.
+syn-099,I was charged twice for one card purchase. I would appreciate a clear update from the card team.
+syn-100,I have not received an update about my loan application. I have tried to find the answer in my account information.
+syn-101,Someone called pretending to be from the bank and asked for my details. I am concerned about the safety of my account.
+syn-102,The balance displayed in the banking app does not refresh. I would appreciate help getting this feature to work.
+syn-103,I was given different answers by two staff members at the branch. I was hoping to get a clear answer while I was there.
+syn-104,I do not understand a fee shown on my monthly account statement. Could someone review the transaction details?
+syn-105,I would like to know how to update my communication preferences. Could someone let me know where to find the details?
+syn-106,I was charged twice for one card purchase. This has made it difficult to complete my usual banking.
+syn-107,I have not received an update about my loan application. Could someone check this and provide an update?
+syn-108,Someone called pretending to be from the bank and asked for my details. Please let me know whether any further steps are needed.
+syn-109,The balance displayed in the banking app does not refresh. I have tried again later and received the same result.
+syn-110,I was given different answers by two staff members at the branch. Could someone explain how this service is meant to work?
+syn-111,I do not understand a fee shown on my monthly account statement. I have checked my records but still need an explanation.
+syn-112,I would like to know how to update my communication preferences. I have looked online but could not find a clear answer.
+syn-113,"I was charged twice for one card purchase. I tried again later, but the issue has not changed."
+syn-114,I have not received an update about my loan application. I need help understanding how this affects my repayments.
+syn-115,Someone called pretending to be from the bank and asked for my details. I have not been able to confirm whether the activity is genuine.
+syn-116,The balance displayed in the banking app does not refresh. Could someone explain how I can complete this online?
+syn-117,I was given different answers by two staff members at the branch. I would like an update before making another trip.
+syn-118,I do not understand a fee shown on my monthly account statement. Please let me know when this should be resolved.
+syn-119,I would like to know how to update my communication preferences. Please let me know what I should do next.
+syn-120,I was charged twice for one card purchase. Could someone look into this and get back to me?
+syn-121,I have not received an update about my loan application. Please let me know how this can be resolved.
+syn-122,Someone called pretending to be from the bank and asked for my details. Could someone review this urgently and contact me?
+syn-123,The balance displayed in the banking app does not refresh. Please let me know if there is another way to do this.
+syn-124,I was given different answers by two staff members at the branch. Please let me know how the branch can assist me.
+syn-125,I do not understand a fee shown on my monthly account statement. I would like to understand what action I need to take.
+syn-126,I would like to know how to update my communication preferences. Thank you for helping me understand this.
+syn-127,The contactless feature on my debit card has stopped working. I have already checked the information available to me.
+syn-128,The balance on my loan account does not match my records. I would appreciate a clear explanation of the next steps.
+syn-129,I clicked a suspicious message link and entered my banking password. Please secure the account and tell me what action to take.
+syn-130,"I cannot download a statement from the online banking website. I have restarted the app, but the problem is still happening."
+syn-131,The queue at the branch moved very slowly during my visit. I would appreciate help arranging a better time to visit.
+syn-132,A direct debit was taken from my account twice this month. Please check the account and explain what happened.
+syn-133,Could you explain the different account options available? I would appreciate a simple explanation.
+syn-134,The contactless feature on my debit card has stopped working. Please review this and explain what I should do next.
+syn-135,The balance on my loan account does not match my records. Please review the details and let me know what options I have.
+syn-136,I clicked a suspicious message link and entered my banking password. I would like this checked as soon as possible.
+syn-137,I cannot download a statement from the online banking website. Please check whether there is an issue with the digital service.
+syn-138,The queue at the branch moved very slowly during my visit. Please review what happened during my visit.
+syn-139,A direct debit was taken from my account twice this month. I would appreciate an update on the status of this payment.
+syn-140,Could you explain the different account options available? Please point me to the right information.
+syn-141,The contactless feature on my debit card has stopped working. I would appreciate a clear update from the card team.
+syn-142,The balance on my loan account does not match my records. I have tried to find the answer in my account information.
+syn-143,I clicked a suspicious message link and entered my banking password. I am concerned about the safety of my account.
+syn-144,I cannot download a statement from the online banking website. I would appreciate help getting this feature to work.
+syn-145,The queue at the branch moved very slowly during my visit. I was hoping to get a clear answer while I was there.
+syn-146,A direct debit was taken from my account twice this month. Could someone review the transaction details?
+syn-147,Could you explain the different account options available? Could someone let me know where to find the details?
+syn-148,The contactless feature on my debit card has stopped working. This has made it difficult to complete my usual banking.
+syn-149,The balance on my loan account does not match my records. Could someone check this and provide an update?
+syn-150,I clicked a suspicious message link and entered my banking password. Please let me know whether any further steps are needed.
+syn-151,I cannot download a statement from the online banking website. I have tried again later and received the same result.
+syn-152,The queue at the branch moved very slowly during my visit. Could someone explain how this service is meant to work?
+syn-153,A direct debit was taken from my account twice this month. I have checked my records but still need an explanation.
+syn-154,Could you explain the different account options available? I have looked online but could not find a clear answer.
+syn-155,"The contactless feature on my debit card has stopped working. I tried again later, but the issue has not changed."
+syn-156,The balance on my loan account does not match my records. I need help understanding how this affects my repayments.
+syn-157,I clicked a suspicious message link and entered my banking password. I have not been able to confirm whether the activity is genuine.
+syn-158,I cannot download a statement from the online banking website. Could someone explain how I can complete this online?
+syn-159,The queue at the branch moved very slowly during my visit. I would like an update before making another trip.
+syn-160,A direct debit was taken from my account twice this month. Please let me know when this should be resolved.
+syn-161,Could you explain the different account options available? Please let me know what I should do next.
+syn-162,The contactless feature on my debit card has stopped working. Could someone look into this and get back to me?
+syn-163,The balance on my loan account does not match my records. Please let me know how this can be resolved.
+syn-164,I clicked a suspicious message link and entered my banking password. Could someone review this urgently and contact me?
+syn-165,I cannot download a statement from the online banking website. Please let me know if there is another way to do this.
+syn-166,The queue at the branch moved very slowly during my visit. Please let me know how the branch can assist me.
+syn-167,A direct debit was taken from my account twice this month. I would like to understand what action I need to take.
+syn-168,Could you explain the different account options available? Thank you for helping me understand this.
+syn-169,I cannot activate the new card using the instructions provided. I have already checked the information available to me.
+syn-170,I would like to change the date of my monthly loan repayment. I would appreciate a clear explanation of the next steps.
+syn-171,My card is missing and I am worried it may have been used. Please secure the account and tell me what action to take.
+syn-172,"The app gives an error when I try to update my contact preferences. I have restarted the app, but the problem is still happening."
+syn-173,I could not find clear information about the branch opening hours. I would appreciate help arranging a better time to visit.
+syn-174,My salary payment has not appeared in my account as expected. Please check the account and explain what happened.
+syn-175,I need information about how to request a bank reference letter. I would appreciate a simple explanation.
+syn-176,I cannot activate the new card using the instructions provided. Please review this and explain what I should do next.
+syn-177,I would like to change the date of my monthly loan repayment. Please review the details and let me know what options I have.
+syn-178,My card is missing and I am worried it may have been used. I would like this checked as soon as possible.
+syn-179,The app gives an error when I try to update my contact preferences. Please check whether there is an issue with the digital service.
+syn-180,I could not find clear information about the branch opening hours. Please review what happened during my visit.
+syn-181,My salary payment has not appeared in my account as expected. I would appreciate an update on the status of this payment.
+syn-182,I need information about how to request a bank reference letter. Please point me to the right information.
+syn-183,I cannot activate the new card using the instructions provided. I would appreciate a clear update from the card team.
+syn-184,I would like to change the date of my monthly loan repayment. I have tried to find the answer in my account information.
+syn-185,My card is missing and I am worried it may have been used. I am concerned about the safety of my account.
+syn-186,The app gives an error when I try to update my contact preferences. I would appreciate help getting this feature to work.
+syn-187,I could not find clear information about the branch opening hours. I was hoping to get a clear answer while I was there.
+syn-188,My salary payment has not appeared in my account as expected. Could someone review the transaction details?
+syn-189,I need information about how to request a bank reference letter. Could someone let me know where to find the details?
+syn-190,I cannot activate the new card using the instructions provided. This has made it difficult to complete my usual banking.
+syn-191,I would like to change the date of my monthly loan repayment. Could someone check this and provide an update?
+syn-192,My card is missing and I am worried it may have been used. Please let me know whether any further steps are needed.
+syn-193,The app gives an error when I try to update my contact preferences. I have tried again later and received the same result.
+syn-194,I could not find clear information about the branch opening hours. Could someone explain how this service is meant to work?
+syn-195,My salary payment has not appeared in my account as expected. I have checked my records but still need an explanation.
+syn-196,I need information about how to request a bank reference letter. I have looked online but could not find a clear answer.
+syn-197,"I cannot activate the new card using the instructions provided. I tried again later, but the issue has not changed."
+syn-198,I would like to change the date of my monthly loan repayment. I need help understanding how this affects my repayments.
+syn-199,My card is missing and I am worried it may have been used. I have not been able to confirm whether the activity is genuine.
+syn-200,The app gives an error when I try to update my contact preferences. Could someone explain how I can complete this online?
+syn-201,I could not find clear information about the branch opening hours. I would like an update before making another trip.
+syn-202,My salary payment has not appeared in my account as expected. Please let me know when this should be resolved.
+syn-203,I need information about how to request a bank reference letter. Please let me know what I should do next.
+syn-204,I cannot activate the new card using the instructions provided. Could someone look into this and get back to me?
+syn-205,I would like to change the date of my monthly loan repayment. Please let me know how this can be resolved.
+syn-206,My card is missing and I am worried it may have been used. Could someone review this urgently and contact me?
+syn-207,The app gives an error when I try to update my contact preferences. Please let me know if there is another way to do this.
+syn-208,I could not find clear information about the branch opening hours. Please let me know how the branch can assist me.
+syn-209,My salary payment has not appeared in my account as expected. I would like to understand what action I need to take.
+syn-210,I need information about how to request a bank reference letter. Thank you for helping me understand this.
+syn-211,A cash machine kept my debit card during a withdrawal. I have already checked the information available to me.
+syn-212,I am having difficulty keeping up with my loan repayments. I would appreciate a clear explanation of the next steps.
+syn-213,I received a security code for a transaction I did not start. Please secure the account and tell me what action to take.
+syn-214,"I am unable to add a payee using online banking. I have restarted the app, but the problem is still happening."
+syn-215,The service I received during my branch visit was not helpful. I would appreciate help arranging a better time to visit.
+syn-216,I need help understanding a transaction on my account statement. Please check the account and explain what happened.
+syn-217,Where can I find information about the bank's customer services? I would appreciate a simple explanation.
+syn-218,A cash machine kept my debit card during a withdrawal. Please review this and explain what I should do next.
+syn-219,I am having difficulty keeping up with my loan repayments. Please review the details and let me know what options I have.
+syn-220,I received a security code for a transaction I did not start. I would like this checked as soon as possible.
+syn-221,I am unable to add a payee using online banking. Please check whether there is an issue with the digital service.
+syn-222,The service I received during my branch visit was not helpful. Please review what happened during my visit.
+syn-223,I need help understanding a transaction on my account statement. I would appreciate an update on the status of this payment.
+syn-224,Where can I find information about the bank's customer services? Please point me to the right information.
+syn-225,A cash machine kept my debit card during a withdrawal. I would appreciate a clear update from the card team.
+syn-226,I am having difficulty keeping up with my loan repayments. I have tried to find the answer in my account information.
+syn-227,I received a security code for a transaction I did not start. I am concerned about the safety of my account.
+syn-228,I am unable to add a payee using online banking. I would appreciate help getting this feature to work.
+syn-229,The service I received during my branch visit was not helpful. I was hoping to get a clear answer while I was there.
+syn-230,I need help understanding a transaction on my account statement. Could someone review the transaction details?
+syn-231,Where can I find information about the bank's customer services? Could someone let me know where to find the details?
+syn-232,A cash machine kept my debit card during a withdrawal. This has made it difficult to complete my usual banking.
+syn-233,I am having difficulty keeping up with my loan repayments. Could someone check this and provide an update?
+syn-234,I received a security code for a transaction I did not start. Please let me know whether any further steps are needed.
+syn-235,I am unable to add a payee using online banking. I have tried again later and received the same result.
+syn-236,The service I received during my branch visit was not helpful. Could someone explain how this service is meant to work?
+syn-237,I need help understanding a transaction on my account statement. I have checked my records but still need an explanation.
+syn-238,Where can I find information about the bank's customer services? I have looked online but could not find a clear answer.
+syn-239,"A cash machine kept my debit card during a withdrawal. I tried again later, but the issue has not changed."
+syn-240,I am having difficulty keeping up with my loan repayments. I need help understanding how this affects my repayments.
+syn-241,I received a security code for a transaction I did not start. I have not been able to confirm whether the activity is genuine.
+syn-242,I am unable to add a payee using online banking. Could someone explain how I can complete this online?
+syn-243,The service I received during my branch visit was not helpful. I would like an update before making another trip.
+syn-244,I need help understanding a transaction on my account statement. Please let me know when this should be resolved.
+syn-245,Where can I find information about the bank's customer services? Please let me know what I should do next.
+syn-246,A cash machine kept my debit card during a withdrawal. Could someone look into this and get back to me?
+syn-247,I am having difficulty keeping up with my loan repayments. Please let me know how this can be resolved.
+syn-248,I received a security code for a transaction I did not start. Could someone review this urgently and contact me?
+syn-249,I am unable to add a payee using online banking. Please let me know if there is another way to do this.
+syn-250,The service I received during my branch visit was not helpful. Please let me know how the branch can assist me.

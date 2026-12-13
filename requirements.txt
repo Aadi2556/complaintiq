@@ -1,6 +1,7 @@
 pandas
 pydantic
 google-genai
+httpx2
 presidio-analyzer
 presidio-anonymizer
 scikit-learn

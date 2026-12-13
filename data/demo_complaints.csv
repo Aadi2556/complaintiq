@@ -1,0 +1,15 @@
+complaint_id,complaint_text,category,urgency
+demo-001,"My replacement debit card has not arrived after two weeks.",Cards,medium
+demo-002,"I was charged twice for one card purchase.",Cards,high
+demo-003,"My loan repayment was taken before the agreed date.",Loans,medium
+demo-004,"I need help understanding the interest on my loan statement.",Loans,low
+demo-005,"I did not make this card payment and want it stopped immediately.",Fraud & Security,critical
+demo-006,"Someone accessed my account and changed the password without permission.",Fraud & Security,critical
+demo-007,"The mobile banking app crashes when I try to view transactions.",Digital Banking,medium
+demo-008,"I cannot sign in to online banking after resetting my password.",Digital Banking,high
+demo-009,"I waited a long time at the branch and could not speak to an adviser.",Branch Service,low
+demo-010,"The branch appointment I booked was cancelled without notice.",Branch Service,medium
+demo-011,"A scheduled bill payment has not reached the company I paid.",Accounts & Payments,high
+demo-012,"Please explain a fee shown on my monthly account statement.",Accounts & Payments,low
+demo-013,"I would like to know the opening hours for your support team.",General Enquiry,low
+demo-014,"Can you explain how I update my contact preferences?",General Enquiry,low
