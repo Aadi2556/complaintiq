@@ -1,0 +1,11 @@
+pandas
+pydantic
+google-genai
+presidio-analyzer
+presidio-anonymizer
+scikit-learn
+streamlit
+python-dotenv
+pytest
+matplotlib
+tqdm
